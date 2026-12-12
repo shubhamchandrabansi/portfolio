@@ -1,0 +1,52 @@
+import type { ExperienceItem } from "@/types";
+
+export const experience: ExperienceItem[] = [
+  {
+    id: "pear-media-tech-lead",
+    position: "Tech Lead",
+    company: "Pear Media LLC",
+    location: "Noida",
+    startDate: "March 2025",
+    endDate: "Present",
+    current: true,
+    responsibilities: [
+      "Lead architecture, planning and delivery for a seven-member engineering team, grown from a team of one.",
+      "Own architecture and delivery across 15+ internal automation platforms.",
+      "Architect an all-platform data backend integrating Meta, Google, TikTok, Snapchat, NewsBreak and SmartNews.",
+      "Built infrastructure syncing data every five minutes across 3,000+ advertising accounts and 60,000+ campaigns.",
+      "Directed CRM and asset-management platforms used by 60+ daily users.",
+      "Directed an HRMS platform adopted by 90+ employees.",
+      "Reduced domain and landing-page setup from approximately one hour to five minutes.",
+      "Reduced campaign optimization, reporting and auditing workflows from approximately one hour to ten minutes.",
+      "Manage advertiser and partner relationships.",
+      "Lead advertising operations and client delivery teams.",
+    ],
+    technologies: [
+      "System Design",
+      "Technical Architecture",
+      "Team Leadership",
+      "Meta API",
+      "Google Ads API",
+      "TikTok Ads API",
+      "AWS",
+    ],
+  },
+  {
+    id: "pear-media-full-stack",
+    position: "Full Stack Developer",
+    company: "Pear Media LLC",
+    location: "Noida",
+    startDate: "March 2024",
+    endDate: "March 2025",
+    current: false,
+    responsibilities: [
+      "Built an internal performance analytics dashboard using React, Node.js and MySQL.",
+      "Tracked spend, revenue, CPC, CTR and EPC across live campaigns.",
+      "Built domain management and landing-page deployment infrastructure using AWS and CloudFront.",
+      "Supported infrastructure for 600+ live domains.",
+      "Integrated RedTrack, Voluum and ClickFlare.",
+      "Monitored uptime and improved platform performance.",
+    ],
+    technologies: ["React", "Node.js", "MySQL", "AWS", "CloudFront", "RedTrack", "Voluum", "ClickFlare"],
+  },
+];
