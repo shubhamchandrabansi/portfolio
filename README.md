@@ -23,10 +23,17 @@ All portfolio content lives in structured, typed data files under `src/data/`:
 
 Edit these files to update site content without touching UI components.
 
-## Assets to add
+## Visuals
 
-- `public/images/profile/` — profile photograph (see README inside)
-- `public/images/projects/` — project screenshots / mockups
+Hero and About sections use generated, code-driven visuals instead of a profile photo
+(`src/components/illustrations/SystemsVisual.tsx`, `TerminalCard.tsx`), and each project card /
+case study uses a custom generated diagram matching its description
+(`src/components/illustrations/ProjectIllustrations.tsx`) instead of a screenshot.
+
+To swap in a real screenshot for a specific project later, set that project's `image.src` in
+`src/data/projects.ts` and drop the file in `public/images/projects/`.
+
+- `public/images/projects/` — optional real project screenshots / mockups
 - `public/images/achievements/` — achievement imagery
 - `public/resume.pdf` — already included
 

@@ -19,10 +19,6 @@ export interface PersonalInfo {
   };
   socialLinks: SocialLink[];
   resumeUrl: string;
-  profileImage: {
-    src: string | null;
-    alt: string;
-  };
 }
 
 export interface Metric {
@@ -40,7 +36,7 @@ export interface ExperienceItem {
   id: string;
   position: string;
   company: string;
-  location: string;
+  location?: string;
   startDate: string;
   endDate: string;
   current: boolean;

@@ -27,15 +27,15 @@ const siteUrl = "https://shubhamchandrabansi.com";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${personalInfo.name} — Tech Lead & Full-Stack Engineer`,
+    default: `${personalInfo.name} — Tech Lead & Technical Product Manager`,
     template: `%s — ${personalInfo.shortName} Chandrabansi`,
   },
   description:
-    "Tech Lead and Full-Stack Engineer building scalable applications, intelligent automation platforms and impactful business systems.",
+    "Tech Lead and Technical Product Manager building scalable applications, intelligent automation platforms and impactful business systems.",
   keywords: [
     "Shubham Kumar Chandrabansi",
     "Tech Lead",
-    "Full-Stack Engineer",
+    "Technical Product Manager",
     "Automation Engineer",
     "Software Architect",
   ],
@@ -44,13 +44,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: `${personalInfo.name} — Tech Lead & Full-Stack Engineer`,
+    title: `${personalInfo.name} — Tech Lead & Technical Product Manager`,
     description: personalInfo.heroDescription,
     siteName: `${personalInfo.name} Portfolio`,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${personalInfo.name} — Tech Lead & Full-Stack Engineer`,
+    title: `${personalInfo.name} — Tech Lead & Technical Product Manager`,
     description: personalInfo.heroDescription,
   },
   robots: {

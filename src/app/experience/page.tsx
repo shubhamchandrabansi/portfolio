@@ -10,7 +10,7 @@ import { Award } from "lucide-react";
 export const metadata: Metadata = {
   title: "Experience",
   description:
-    "Professional experience as Tech Lead and Full-Stack Developer at Pear Media LLC, plus university leadership and technical achievements.",
+    "Professional experience as Technical Product Manager at Somo Media, Tech Lead and Full-Stack Developer at Pear Media LLC, plus university leadership and technical achievements.",
 };
 
 export default function ExperiencePage() {

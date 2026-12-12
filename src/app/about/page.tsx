@@ -4,13 +4,13 @@ import { personalInfo, aboutContent, focusAreas } from "@/data/personal";
 import { Container } from "@/components/ui/Container";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { Button } from "@/components/ui/Button";
-import { PortraitFrame } from "@/components/ui/PortraitFrame";
+import { TerminalCard } from "@/components/illustrations/TerminalCard";
 import { RevealOnScroll } from "@/components/ui/RevealOnScroll";
 
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Tech Lead and Full-Stack Engineer with a career spanning full-stack development, automation platform architecture and engineering leadership.",
+    "Tech Lead and Technical Product Manager with a career spanning full-stack development, automation platform architecture and engineering leadership.",
 };
 
 const philosophy = [
@@ -51,12 +51,7 @@ export default function AboutPage() {
 
         <div className="mt-14 grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
           <RevealOnScroll>
-            <PortraitFrame
-              src={personalInfo.profileImage.src}
-              alt={personalInfo.profileImage.alt}
-              initials="SC"
-              className="max-w-sm"
-            />
+            <TerminalCard className="max-w-sm" />
             <Button href={personalInfo.resumeUrl} variant="secondary" external className="mt-6 w-full">
               Download Resume
               <Download size={16} />

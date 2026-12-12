@@ -34,7 +34,9 @@ export function ExperienceTimeline({
                   {item.startDate} – {item.endDate}
                 </span>
               </div>
-              <p className="mt-1 text-xs text-text-muted">{item.location}</p>
+              {item.location && (
+                <p className="mt-1 text-xs text-text-muted">{item.location}</p>
+              )}
 
               <ul className="mt-4 space-y-2">
                 {item.responsibilities.map((responsibility) => (

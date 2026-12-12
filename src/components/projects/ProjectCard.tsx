@@ -4,6 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 import type { Project } from "@/types";
 import { cn } from "@/lib/utils";
 import { Badge } from "@/components/ui/Badge";
+import { projectIllustrations } from "@/components/illustrations/ProjectIllustrations";
 
 export function ProjectCard({
   project,
@@ -34,11 +35,8 @@ export function ProjectCard({
             className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
           />
         ) : (
-          <div className="bg-grid absolute inset-0 flex flex-col items-center justify-center gap-2 p-6 text-center">
-            <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-text-muted">
-              Visual placeholder
-            </span>
-            <span className="font-heading text-sm text-text-secondary">{project.name}</span>
+          <div className="bg-grid absolute inset-0 flex items-center justify-center p-4 transition-transform duration-500 group-hover:scale-[1.03]">
+            <Illustration slug={project.slug} />
           </div>
         )}
       </div>
@@ -69,4 +67,10 @@ export function ProjectCard({
       </div>
     </Link>
   );
+}
+
+function Illustration({ slug }: { slug: string }) {
+  const Graphic = projectIllustrations[slug];
+  if (!Graphic) return null;
+  return <Graphic />;
 }

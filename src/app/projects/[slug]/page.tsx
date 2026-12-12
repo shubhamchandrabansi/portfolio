@@ -9,6 +9,7 @@ import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { RevealOnScroll } from "@/components/ui/RevealOnScroll";
 import { ProjectCard } from "@/components/projects/ProjectCard";
+import { projectIllustrations } from "@/components/illustrations/ProjectIllustrations";
 
 export function generateStaticParams() {
   return projects.map((project) => ({ slug: project.slug }));
@@ -83,11 +84,11 @@ export default async function ProjectCaseStudyPage({
               {project.image.src ? (
                 <Image src={project.image.src} alt={project.image.alt} fill className="object-cover" />
               ) : (
-                <div className="bg-grid absolute inset-0 flex flex-col items-center justify-center gap-2 p-6 text-center">
-                  <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-text-muted">
-                    Project visual placeholder
-                  </span>
-                  <span className="font-heading text-sm text-text-secondary">{project.name}</span>
+                <div className="bg-grid absolute inset-0 flex items-center justify-center p-6">
+                  {(() => {
+                    const Graphic = projectIllustrations[project.slug];
+                    return Graphic ? <Graphic /> : null;
+                  })()}
                 </div>
               )}
             </div>
@@ -116,11 +117,6 @@ export default async function ProjectCaseStudyPage({
               <p className="leading-relaxed text-text-secondary">
                 {project.caseStudy.solutionArchitecture}
               </p>
-              <div className="mt-5 flex items-center justify-center rounded-xl border border-dashed border-border bg-bg-card p-10 text-center">
-                <span className="font-mono text-xs uppercase tracking-[0.15em] text-text-muted">
-                  Architecture diagram placeholder — add a sanitized diagram to public/images/projects
-                </span>
-              </div>
             </CaseStudySection>
 
             <CaseStudySection title="Core Features" delay={0.16}>

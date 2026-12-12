@@ -3,16 +3,16 @@ import type { PersonalInfo, Metric, FocusArea, NavLink } from "@/types";
 export const personalInfo: PersonalInfo = {
   name: "Shubham Kumar Chandrabansi",
   shortName: "Shubham",
-  designation: "Tech Lead / Full-Stack Engineer",
+  designation: "Tech Lead / Technical Product Manager",
   location: "Delhi, India",
   email: "shubhamchandrabansi@gmail.com",
   brandStatement: "I build systems that make businesses scale.",
   heroHeadline: "I build systems that make businesses scale.",
   heroDescription:
-    "I'm a Tech Lead and Full-Stack Engineer focused on building scalable applications, intelligent automation platforms and impactful business systems.",
+    "I'm a Tech Lead and Technical Product Manager focused on building scalable applications, intelligent automation platforms and impactful business systems.",
   availability: {
-    isAvailable: false,
-    label: "Open to select opportunities",
+    isAvailable: true,
+    label: "Open to connect",
   },
   socialLinks: [
     {
@@ -32,10 +32,6 @@ export const personalInfo: PersonalInfo = {
     },
   ],
   resumeUrl: "/resume.pdf",
-  profileImage: {
-    src: null,
-    alt: "Shubham Kumar Chandrabansi",
-  },
 };
 
 export const metrics: Metric[] = [
@@ -83,7 +79,7 @@ export const aboutContent = {
   heading: "Engineering beyond writing code.",
   biography: [
     "I'm an engineering professional who enjoys solving complex problems through software.",
-    "My journey has evolved from building full-stack applications to leading engineering teams and architecting business-critical platforms.",
+    "My journey has evolved from building full-stack applications to leading engineering teams, architecting business-critical platforms, and most recently stepping into technical product management — translating business strategy into engineering execution.",
     "I enjoy turning repetitive workflows into reliable systems that save time, improve visibility and help businesses scale.",
     "My approach combines hands-on development, system architecture, technical leadership and business-oriented problem solving.",
   ],

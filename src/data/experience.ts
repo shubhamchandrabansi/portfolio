@@ -2,13 +2,37 @@ import type { ExperienceItem } from "@/types";
 
 export const experience: ExperienceItem[] = [
   {
+    id: "somo-media-tpm",
+    position: "Technical Product Manager",
+    company: "Somo Media",
+    startDate: "September 2026",
+    endDate: "Present",
+    current: true,
+    responsibilities: [
+      "Own product strategy and roadmap, translating business goals into prioritized, shippable requirements.",
+      "Partner with engineering, design and business stakeholders to scope, sequence and deliver product initiatives.",
+      "Bridge technical architecture decisions with business and customer requirements.",
+      "Define product success metrics and track performance post-launch.",
+      "Lead cross-functional planning cycles, including sprint and release planning.",
+      "Conduct stakeholder and user research to validate product direction.",
+    ],
+    technologies: [
+      "Product Strategy",
+      "Roadmapping",
+      "Stakeholder Management",
+      "Cross-functional Leadership",
+      "Agile / Scrum",
+      "Technical Specification",
+    ],
+  },
+  {
     id: "pear-media-tech-lead",
     position: "Tech Lead",
     company: "Pear Media LLC",
     location: "Noida",
     startDate: "March 2025",
-    endDate: "Present",
-    current: true,
+    endDate: "September 2026",
+    current: false,
     responsibilities: [
       "Lead architecture, planning and delivery for a seven-member engineering team, grown from a team of one.",
       "Own architecture and delivery across 15+ internal automation platforms.",

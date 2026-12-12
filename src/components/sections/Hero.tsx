@@ -5,7 +5,7 @@ import { Mail, ArrowRight, Download } from "lucide-react";
 import { personalInfo } from "@/data/personal";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
-import { PortraitFrame } from "@/components/ui/PortraitFrame";
+import { ProductBridgeVisual } from "@/components/illustrations/ProductBridgeVisual";
 import { GithubIcon, LinkedinIcon } from "@/components/ui/icons";
 
 const iconMap = { linkedin: LinkedinIcon, github: GithubIcon, email: Mail };
@@ -58,7 +58,7 @@ export function Hero() {
             {personalInfo.heroDescription}
           </motion.p>
 
-          {!personalInfo.availability.isAvailable && personalInfo.availability.label && (
+          {personalInfo.availability.label && (
             <motion.div
               custom={3}
               initial="hidden"
@@ -122,12 +122,7 @@ export function Hero() {
           className="relative mx-auto w-full max-w-sm lg:max-w-none"
         >
           <div className="absolute -inset-4 -z-10 rounded-3xl border border-border/60" />
-          <PortraitFrame
-            src={personalInfo.profileImage.src}
-            alt={personalInfo.profileImage.alt}
-            initials="SC"
-            priority
-          />
+          <ProductBridgeVisual />
         </motion.div>
       </Container>
     </section>

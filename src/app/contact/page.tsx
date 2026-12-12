@@ -10,7 +10,7 @@ import { GithubIcon, LinkedinIcon } from "@/components/ui/icons";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch to discuss engineering challenges, automation platforms or technical leadership opportunities.",
+    "Open to connecting on engineering challenges, automation platforms and technical leadership — reach out anytime.",
 };
 
 const iconMap = { linkedin: LinkedinIcon, github: GithubIcon, email: Mail };

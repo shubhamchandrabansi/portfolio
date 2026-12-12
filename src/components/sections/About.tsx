@@ -1,9 +1,9 @@
 import { Code2, Cpu, Users } from "lucide-react";
-import { aboutContent, focusAreas, personalInfo } from "@/data/personal";
+import { aboutContent, focusAreas } from "@/data/personal";
 import { Container } from "@/components/ui/Container";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { Button } from "@/components/ui/Button";
-import { PortraitFrame } from "@/components/ui/PortraitFrame";
+import { TerminalCard } from "@/components/illustrations/TerminalCard";
 import { RevealOnScroll } from "@/components/ui/RevealOnScroll";
 import { ArrowRight } from "lucide-react";
 
@@ -14,12 +14,7 @@ export function About() {
     <section id="about" className="border-b border-border py-20 md:py-28">
       <Container className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
         <RevealOnScroll>
-          <PortraitFrame
-            src={personalInfo.profileImage.src}
-            alt={personalInfo.profileImage.alt}
-            initials="SC"
-            className="max-w-sm"
-          />
+          <TerminalCard className="max-w-sm" />
         </RevealOnScroll>
 
         <div>
