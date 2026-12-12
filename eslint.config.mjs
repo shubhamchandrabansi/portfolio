@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Custom build output directory (see next.config.ts distDir).
+    "dist/**",
   ]),
 ]);
 
